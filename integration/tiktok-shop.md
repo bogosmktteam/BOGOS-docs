@@ -22,7 +22,7 @@ Make sure your Free Gift offers are set to **Active** so they can be synced to T
 
 ![](<../.gitbook/assets/Pasted image 2026-11-30 03.47.51.png>)
 
-<mark style="background-color:$info;">**Step 2: Install**</mark> [<mark style="background-color:$info;">**TikTok from the Shopify App Store**</mark>](https://apps.shopify.com/tiktok?utm_source=partner\&utm_medium=integration\&utm_campaign=BOGOS)
+<mark style="background-color:$info;">**Step 2: Install**</mark> [<mark style="background-color:$info;">**TikTok from the Shopify App Store**</mark>](https://apps.shopify.com/tiktok?utm_source=integration\&utm_medium=BOGOS_app)
 
 <mark style="background-color:$info;">**Step 3: Enable the BOGOS–TikTok Integration**</mark>
 
