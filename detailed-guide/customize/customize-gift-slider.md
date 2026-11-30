@@ -34,7 +34,7 @@ Customize Gift Slider is designed to help you adjust the text, colors, layout, a
 
 ### 1.2. Advanced <a href="#h.4iowmdam2shk" id="h.4iowmdam2shk"></a>
 
-<figure><img src="../../.gitbook/assets/image (64).png" alt=""><figcaption></figcaption></figure>
+![](<../../.gitbook/assets/Pasted image 2026-11-30 10.01.22.png>)
 
 **Product display**: This lets you set up how gift products are visually presented, helping customers better interact with the gift offer.
 
@@ -49,6 +49,15 @@ Customize Gift Slider is designed to help you adjust the text, colors, layout, a
 **Switch to disable slider**: This checkbox lets customers temporarily disable the slider. Set the time duration in minutes.
 
 **Allow adding multiple gift**: Enable customers to select more than one gift.
+
+**After close behavior:** Choose how the Gift slider behaves after a customer closes it. Select one of 2 options:
+
+* **Keep showing until gifts are selected (default):** The Gift slider reopens whenever customers reload or navigate the store until they have selected all qualified gifts.&#x20;
+* **Show again when a new gift is unlocked:** Once customers close the Gift slider, it stays closed and will only reopen when a new offer is unlocked.&#x20;
+
+{% hint style="warning" %}
+This option only affects the Gift slider popup. Gift sliders embedded into a store page are not affected.
+{% endhint %}
 
 ### 1.3. Page Display <a href="#h.xshwd5hzjfmm" id="h.xshwd5hzjfmm"></a>
 
@@ -66,11 +75,15 @@ Customize Gift Slider is designed to help you adjust the text, colors, layout, a
 
 ### 1.4. Text <a href="#h.fyb024kjj98l" id="h.fyb024kjj98l"></a>
 
-<figure><img src="../../.gitbook/assets/image (66).png" alt=""><figcaption></figcaption></figure>
+![](<../../.gitbook/assets/Pasted image 2026-11-30 10.13.56.png>)
 
-* **Gift slider title**: This is the headline that appears at the top of the gift slider window.
-* **Add to cart button**: Name of add to cart button.
-* **Disable slider text**: The name of a checkbox that lets customers disable the gift slider and not show it again for a few minutes.
+Fill content to:
+
+* Gift slider title
+* Add to cart button
+* Out of stock text
+* Number of gift can be added (use the \{{number\}} variable to show the number)
+* Number of gift added (use the \{{number\}} variable to show the number)
 
 ### 1.5. Color  <a href="#h.ajm0shjqjvk8" id="h.ajm0shjqjvk8"></a>
 

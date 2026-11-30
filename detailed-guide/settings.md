@@ -159,11 +159,17 @@ Shopify decides product availability based on inventory, market, location, shipp
 
 #### 2.3. Gift behavior and prices
 
-![](<../.gitbook/assets/unknown (406).png>)
+![](<../.gitbook/assets/Pasted image 2026-11-30 09.58.54.png>)
 
 This section controls how gifts are added to the cart and how their discount is calculated.
 
 * **Automatically add gift to cart:** When there is only one gift selected in the offer, this gift is automatically added to the customer's cart. If disabled, gift products always appear in a gift slider.
+  * **Prevent re-adding gifts after customers remove them:** By default, gifts are always added when the offer condition is met. Turn this option on to let customers decline gifts until the cart is emptied. Once a customer removes a gift from their cart, BOGOS will not add it back.
+
+{% hint style="warning" %}
+The Prevent re-adding option only appears when Automatically add gift to cart is enabled.
+{% endhint %}
+
 * **Gift price must be less than/equal to products:** Restricts customers to only getting gifts at a price lower than or equal to the items in their cart. When enabled, choose whether the gift item's price is calculated by Current price or Compare-at price.
 * **Limit one selection per gift:** Restricts customers from picking a gift item a second time from the gift slider. They can no longer select this gift item even if they meet the conditions of other offers with the same gift.
 * **Exclude added product:** Restricts customers from getting a gift if they already have the same item in their cart.
