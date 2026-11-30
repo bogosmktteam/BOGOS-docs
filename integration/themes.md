@@ -4,6 +4,8 @@ description: BOGOS seamlessly integrates with your custom Shopify themes
 
 # Themes
 
+{% embed url="https://youtu.be/5Mc0vGzw_Qo" %}
+
 ### What each tool does
 
 #### BOGOS:
