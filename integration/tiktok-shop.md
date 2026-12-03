@@ -4,11 +4,15 @@ description: >-
   effort and a more seamless, platform-native shopping experience.
 ---
 
-# Tiktok Shop
+# TikTok Shop
 
 By connecting BOGOS with TikTok Shop, merchants can create and manage Free Gift offers directly in BOGOS and sync eligible promotions to TikTok Shop, making it easier to run gift campaigns while delivering a smoother shopping experience for TikTok customers.
 
 ### How to Integrate BOGOS with TikTok
+
+{% hint style="success" %}
+If you run into any issues, just contact our support team and we'll be happy to help!
+{% endhint %}
 
 <mark style="background-color:$info;">**Step 1: Install BOGOS and Set Up Your Gift Offers**</mark>
 
