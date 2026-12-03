@@ -117,6 +117,113 @@ As the limitation of the current synced data, some setup may have mistakes. You 
 
 Sidekick pre-fills the offer as an unsaved draft in the BOGOS builder. Nothing goes live until you review and click Save.
 
+### 5. Check Offers and Orders
+
+When an offer created with BOGOS isn't showing up, an order didn't get the gift or discount, or you want to know whether an offer works with a discount code, Sidekick runs the checks for you and explains what it finds.
+
+#### a) Check why an offer isn't working
+
+Just tell Sidekick the offer isn't working, and it goes through these checks in order, stopping at the first thing it can explain:
+
+* **Offer status:** running, scheduled, expired, deactivated, or failed to save.
+* **BOGOS app embed:** whether BOGOS is enabled on your live theme.
+* **Offer configuration:** conditions, gifts, products covered, discount tiers, schedule, and priority if more than one offer applies.
+* **Gift settings:** shop-wide settings that affect gifts (automatically adding gifts, deducting inventory, draft orders, and more).
+* **Product and gift availability:** product status, sales channels, and stock.
+
+Example prompts:
+
+* "Why isn't my BOGO offer showing on my store?"
+* "Check offer Summer Bundle."
+* "Is my Free Gift offer running right now?"
+
+{% hint style="info" %}
+If Sidekick can't identify the issue, the best way is to contact our support team via live chat.
+{% endhint %}
+
+#### b) Check whether an offer works with a discount code
+
+Sidekick explains whether your BOGOS offer stacks with discount codes based on how the offer runs (as a cloned gift product, through cart transform, or as a Shopify discount).&#x20;
+
+If you want to change how it combines, Sidekick opens the right editor and, for Volume Discount and Product Discount, pre-fills the combination change, you just click Save.
+
+Example prompts:
+
+* "Does my Free Gift offer work with the SUMMER20 code?"
+* "Can I combine my Volume Discount with a shipping code?"
+
+#### c) Check why a specific order didn't get the gift or discount
+
+What Sidekick checks:
+
+* Order date vs the offer's schedule, even if the schedule has been changed since.
+* Two orders side by side, to find why one got the gift and the other didn't.
+* The gift's inventory right before the order was placed, and inventory changes around that time.
+
+{% hint style="info" %}
+Sidekick explains the most likely cause but can't confirm with 100% certainty. For deeper investigation, the best way is to contact our support team via live chat.
+{% endhint %}
+
+Example prompts:
+
+* "Why didn't order #1045 get the free gift?"
+* "Compare order #1045 and order #1046."
+
+#### d) Hand off to BOGOS support
+
+If Sidekick can't resolve the issue, it opens a Contact BOGOS support chat page with the details pre-filled. You just review and send.
+
+What's pre-filled:
+
+* **Request:** a short summary of the issue.
+* **Your question:** the question you asked Sidekick.
+* **Already checked by Sidekick:** the checks Sidekick already ran (status, app embed, setup, settings, and more).
+
+![](<../../.gitbook/assets/Pasted image 2026-12-03 03.36.31.png>)
+
+Please follow these steps:
+
+1. Review the pre-filled details on the Contact BOGOS support chat page.
+2. Click **Paste to support chat**. The BOGOS support chat window opens with the message already dropped in.
+3. Review the message in the chat and edit it if needed.
+4. Click **Send** to reach the support team.
+
+![](<../../.gitbook/assets/Pasted image 2026-12-03 03.36.37.png>)
+
+### 6. Edit Offers from Sidekick
+
+Sidekick can enable, disable, or pre-fill edits to your offers. You stay in control, Sidekick proposes the change, you click Apply, review it in the BOGOS editor, and click Save to publish.
+
+![](<../../.gitbook/assets/Pasted image 2026-12-03 03.36.43.png>)
+
+What Sidekick can pre-fill:
+
+* Offer name, start and end time, and discount combination, for all editable offers.
+* Discount type and discount value, for Product Discount.
+* Discount value for each tier, for Volume Discount.
+
+To edit an offer, please follow these steps:
+
+1. Ask Sidekick to make the change (for example, "Rename Summer Bundle to Summer Collection Bundle" or "Change my Volume Discount Tier 2 to 15% off").
+2. Review Sidekick's proposed change in the chat.
+3. Click **Apply**.&#x20;
+4. Review the change in the editor. If any customer-facing text still shows the old value, Sidekick flags it so you can update it too.
+5. Click **Save** to publish.
+
+{% hint style="warning" %}
+If you click **Dismiss** on the banner, or click **Discard** in the editor, nothing is saved.
+{% endhint %}
+
+Example prompts:
+
+* "Turn off my Winter Sale offer."
+* "Extend my Free Gift offer end date to December 31."
+* "Change my Product Discount to 20% off."
+
+{% hint style="info" %}
+Sidekick cannot delete offers or change shop-wide settings. For those, open BOGOS Settings directly.
+{% endhint %}
+
 ### Best Practices for Writing Prompts
 
 * Be specific: state the offer type, product/collection, quantity, and discount value clearly.
