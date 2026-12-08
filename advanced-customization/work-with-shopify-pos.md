@@ -140,4 +140,4 @@ To activate, please follow these steps:
 4. Under Activate on, toggle on Product details.
 5. Click Save.
 
-Once done, the Classic Bundle will appear on the product detail page in Shopify POS (available on both iOS and Android). Your customers can select variants and tap Add bundle to add it to their cart.
+Once done, the Classic Bundle will appear on the product detail page in Shopify POS (available on both iOS and Android). Your in-store staff can select variants and tap Add bundle to add it to the customer's cart.
