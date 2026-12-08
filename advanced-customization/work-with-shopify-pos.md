@@ -64,7 +64,7 @@ _For details, please visit_ [_Create Gift Offer_](../detailed-guide/gift-offer/c
 
 ### Choose a gift(s) from a list on POS
 
-When the POS cart meets your offer conditions, customers will receive a real-time notification and can pick the one(s) they like from a gift list.&#x20;
+When the POS cart meets your offer conditions, in-store staff will receive a real-time notification and can select the customer's preferred gift(s) from the gift list.
 
 **To add gifts to their order:**
 
