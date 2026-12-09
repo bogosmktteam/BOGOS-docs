@@ -1,41 +1,67 @@
 ---
-description: >-
-  Here you can track the overall and individual performance of all your bundle
-  offers created with BOGOS.
+description: Track the performance of your bundle offers.
 ---
 
 # Bundle Analytics
 
-{% embed url="https://youtu.be/vd_Z9KEHm-8?si=fq5pADgSH6H4vU6O&t=155" %}
+Bundle Analytics shows the performance of orders that include at least one BOGOS bundle offer, from storefront view to checkout.
 
-## 1. Filter&#x20;
+{% embed url="https://youtu.be/vd_Z9KEHm-8?si=CPL0FCZgkwCprhoZ&t=156" %}
 
-<figure><img src="../../.gitbook/assets/image (238).png" alt=""><figcaption></figcaption></figure>
+Reviewing Bundle Analytics includes the 5 sections:
 
-### Filter by timeframe&#x20;
+1. Filters
+2. Summary metrics
+3. Overview funnel
+4. Sales
+5. Orders
 
-Filter a fixed timeframe to analyze the performance of campaigns within a period.&#x20;
+### 1. Filters
 
-### Filter by offer&#x20;
+![](<../../.gitbook/assets/Pasted image 2026-12-09 10.49.14.png>)
 
-This filter will help you to analyze the performance of each offer.&#x20;
+* **Offer type:** Bundle.
+* **By offer:** Filter by a single bundle offer. Deleted or expired offers that produced orders remain in the list.
+* **Timeframe:** Choose a preset or custom date range. The selected range is kept when you switch between offer types.
 
-{% hint style="info" %}
-All bundles that resulted in an order will appear in the filter to be selected, even deleted/expired bundles.
-{% endhint %}
+### 2. Summary metrics
 
-## 2. Big numbers
+![](<../../.gitbook/assets/Pasted image 2026-12-09 10.49.17.png>)
 
-<figure><img src="../../.gitbook/assets/image (240).png" alt=""><figcaption></figcaption></figure>
+* **Total order revenue:** Revenue from orders that include at least one bundle.
+* **Total bundle revenue:** Revenue from the products belonging to the bundle offer.
+* **Orders with bundles:** Number of orders that include at least one bundle.
+* **Average order value:** Total order revenue divided by Orders with bundles.
+* **Add to cart value:** Total cart value at the moment the bundle was added.
+* **Total bundle purchased:** Number of bundles purchased.
 
-<table><thead><tr><th width="246">Field</th><th>Definition</th></tr></thead><tbody><tr><td>Total order revenue</td><td>The total revenue from all orders that include a bundle.</td></tr><tr><td>Total bundle revenue</td><td>The total revenue generated from the bundles within orders.</td></tr><tr><td>Orders with bundles</td><td>The total number of orders that contain at least one bundle</td></tr><tr><td>Average order value (AOV)</td><td>The average revenue per order that contains a bundle (Total order revenue/Orders with bundles)</td></tr><tr><td>Add to cart value</td><td>The average revenue generated each time a customer clicks “Add to Cart” on a bundle (Bundle revenue/number of "Art to cart" clicks)</td></tr><tr><td>Total bundles purchase</td><td>The total number of bundles purchased</td></tr></tbody></table>
+### 3. Overview funnel
 
-## 3. Overview funnel
+![](<../../.gitbook/assets/Pasted image 2026-12-09 10.49.20.png>)
 
-The overview funnel gives you a view into how your bundles convert through 3 important stages:
+A three-stage funnel showing how customers move from viewing a bundle to placing an order:
 
-<table><thead><tr><th width="246">Field</th><th>Definition</th></tr></thead><tbody><tr><td>Bundle view</td><td>The number of times a product page containing a bundle has been viewed.</td></tr><tr><td>Total bundle revenue</td><td>The number of clicks on the “Add to Cart” button from the bundle widget</td></tr><tr><td>Orders</td><td>The total number of orders that include a bundle</td></tr></tbody></table>
+* **Bundle view:** Product page views with a bundle offer.
+* **Add to carts:** Add-to-cart clicks on the bundle widget.
+* **Orders:** Orders that include a bundle.
 
-## 4. Order details
+### 4. Sales
 
-<table><thead><tr><th width="129">Field</th><th width="172">Format </th><th>Definition</th></tr></thead><tbody><tr><td>Order</td><td>string</td><td>The name of the order, similar to Orders admin in Shopify</td></tr><tr><td>Date</td><td>date time</td><td>The time when the order is created</td></tr><tr><td>Gift</td><td>text</td><td>Product title of the gift product included in the order</td></tr><tr><td>Total </td><td>currency</td><td>Revenue of the order</td></tr><tr><td>Action</td><td>button</td><td><ul><li>View: Open order details in Shopify Admin </li><li>Delete: Delete order from Analytics</li></ul></td></tr></tbody></table>
+![](<../../.gitbook/assets/Pasted image 2026-12-09 10.49.23.png>)
+
+* **Bundle revenue chart:** Daily bundle revenue.
+* **Orders with bundle chart:** Daily number of orders with a bundle.
+
+### 5. Orders
+
+![](<../../.gitbook/assets/Pasted image 2026-12-09 10.49.25.png>)
+
+The table lists every order included in the metrics above.
+
+<table data-header-hidden><thead><tr><th width="132.625"></th><th></th></tr></thead><tbody><tr><td><strong>Column</strong></td><td><strong>Description</strong></td></tr><tr><td>Order</td><td>Order name, same as in Shopify Orders admin.</td></tr><tr><td>Date</td><td>When the order was created.</td></tr><tr><td>Bundle type</td><td>Type of the bundle applied (e.g., Classic bundle, Bundle page). Click View details to expand when there are multiple types.</td></tr><tr><td>Bundle items</td><td>Products in the bundle. Click View details to expand the list.</td></tr><tr><td>Bundle value</td><td>Revenue of the bundle products.</td></tr><tr><td>Order value</td><td>Total revenue of the order.</td></tr><tr><td>Action</td><td>Click the eye icon to open the order in Shopify Admin. Click the trash icon to remove the order from Bundle Analytics. This action is not reversible and does not affect the order on Shopify.</td></tr></tbody></table>
+
+To export this data, see [Export Data](./#export-data) in the Analytics overview.
+
+### Need Help?
+
+If you need any assistance, feel free to reach out to our customer support team via live chat within our BOGOS app.

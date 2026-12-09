@@ -69,8 +69,10 @@
   * [AI Theme Detector](detailed-guide/customize/ai-theme-detector.md)
   * [Customize Quantity break](detailed-guide/customize/customize-quantity-break.md)
 * [Analytics](detailed-guide/analytics/README.md)
-  * [Offer Analytics](detailed-guide/analytics/offer-analytics.md)
+  * [All Offer Types Analytics](detailed-guide/analytics/all-offer-types-analytics.md)
+  * [Gift Analytics](detailed-guide/analytics/gift-analytics.md)
   * [Bundle Analytics](detailed-guide/analytics/bundle-analytics.md)
+  * [Discount Analytics](detailed-guide/analytics/discount-analytics.md)
   * [Upsell Analytics](detailed-guide/analytics/upsell-analytics.md)
 * [Settings](detailed-guide/settings.md)
 * [Translation](detailed-guide/translation.md)
@@ -88,7 +90,7 @@
 * [Work with Shopify POS](advanced-customization/work-with-shopify-pos.md)
 * [Works with Headless/Hydrogen](advanced-customization/works-with-headless-hydrogen.md)
 
-## Integration
+## <i class="fa-link">:link:</i> Integration
 
 * [Integration Partner list](integration/integration-partner-list.md)
 * [Top Integrated Cart Drawer Apps](integration/top-integrated-cart-drawer-apps/README.md)
