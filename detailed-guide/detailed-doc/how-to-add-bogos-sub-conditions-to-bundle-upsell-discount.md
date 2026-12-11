@@ -15,6 +15,8 @@ Overall, sub-conditions **add extra rules to decide who can see and get your off
 * You can combine multiple sub-conditions in one offer. Customers must meet all of them to qualify for your offer.
 {% endhint %}
 
+{% embed url="https://youtu.be/GRiSh3MMfhE" %}
+
 ### 1. Specific Link Address
 
 This condition only allows customers who access your store through a specific link to get your offers. Use this for email campaigns, social media posts, or influencer partnerships to target specific traffic sources.
