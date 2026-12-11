@@ -160,6 +160,8 @@ You can combine any conditions together to make offers specifically to your cust
 
 This condition only allows customers who access to your store through specific link to get gifts. Enter a word to customize the URL for each campaign. This feature is most suitable for any social and email campaign.
 
+{% embed url="https://youtu.be/GRiSh3MMfhE?si=gWjkj-VuCTw2nWSU" %}
+
 **Customize the offer link:**
 
 Alternatively, if you want to add the parameter to an existing link on your store, use the Copy parameter option to copy just the parameter (e.g., ?freegifts\_code=summersale2024).
