@@ -6,14 +6,14 @@ description: >-
 
 # GemPages
 
-[GemPages](https://gempages.net/?ref=b111zpqX) is a powerful, conversion-focused page builder designed to enhance your Shopify stores. With over 80 conversion-optimized templates and AI-powered layout generation from images or URLs, GemPages offers an effortless way to design a unique, branded online store.&#x20;
+[GemPages](https://gempages.net/?ref=b111zpqX) is an AI page & funnel builder designed to enhance your Shopify stores. With 400+ CRO templates & pre-built sections, sales funnels with post-purchase upsells, and AI page building through GemPages MCP, GemPages offers an effortless way to design a unique, branded online store..&#x20;
 
 **GemPages key features:**
 
 * All page types: Home, Product, Collection, FAQ, Blog Posts, and Landing Pages
 * Stunning mobile-friendly templates that work with the latest Shopify themes
 * Built-in sales boosters: Countdown, Stock Counter, Bundles, Before & After
-* Minimalized building effort: Turn images/URLs into layouts in seconds with AI
+* AI page building: Build and refine pages from Claude or ChatGPT with GemPages MCP
 * Enhanced productivity: Global Style, Product Assignment, Theme Sections and more
 
 {% hint style="info" %}
