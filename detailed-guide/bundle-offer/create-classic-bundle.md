@@ -155,7 +155,7 @@ Under the card, a counter line always shows: This bundle widget shows on {n} of 
 
 {% hint style="warning" %}
 * If you remove a product from the bundle after ticking it, it is automatically removed from the display list and the counter updates.
-* If you untick all products, the bundle is saved, but the widget won't appear on any page.
+* If you choose **Selected products only**, you must select at least one product page. Otherwise, the bundle cannot be saved.
 {% endhint %}
 
 ### 5. Create a product for this bundle (optional)
